@@ -1,4 +1,3 @@
-Welcome to the chapter01_begin wiki!
 ## 수업을 시작하며 (2022.09.06)
 이클립스는 Eclipse 2020.9 version을 사용할 것이다.
 이클립스에서 Java Project를 생성하고 src 하위에 Package를 만든 다음 Class를 생성하여 수업을 할 것이다.
